@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de Taxas e Margem do TikTok Shop Brasil</title>
+<meta name="description" content="Calcule comissão, taxa fixa, frete e lucro líquido do seu produto no TikTok Shop Brasil. Gratuito, sem cadastro.">
+<link rel="stylesheet" href="style.css">
+<!-- ADSENSE: espaço para o script do Google AdSense -->
+</head>
+<body>
+<header>
+  <h1>Calculadora de Taxas e Margem do TikTok Shop Brasil</h1>
+  <p>Descubra quanto sobra no seu bolso em cada venda.</p>
+</header>
+
+<main>
+  <!-- ADSENSE: bloco de anúncio topo -->
+  <div class="ad" aria-hidden="true">espaço para anúncio</div>
+
+  <section class="card">
+    <h2>Dados do produto</h2>
+    <form id="f" onsubmit="return false">
+      <label>Preço de venda (R$)
+        <input id="preco" type="number" min="0" step="0.01" value="59.90" inputmode="decimal">
+      </label>
+      <div class="row">
+        <label>Desconto do vendedor
+          <input id="desconto" type="number" min="0" step="0.01" value="0" inputmode="decimal">
+        </label>
+        <label>Tipo
+          <select id="descTipo">
+            <option value="rs">R$</option>
+            <option value="pct">%</option>
+          </select>
+        </label>
+      </div>
+      <label>Custo do produto (R$)
+        <input id="custo" type="number" min="0" step="0.01" value="20" inputmode="decimal">
+      </label>
+      <label>Imposto / Nota Fiscal (%)
+        <input id="imposto" type="number" min="0" max="100" step="0.01" value="6" inputmode="decimal">
+      </label>
+      <label>Comissão de afiliado (%) — opcional
+        <input id="afiliado" type="number" min="0" max="100" step="0.01" value="0" inputmode="decimal">
+      </label>
+      <label class="chk"><input id="frete" type="checkbox" checked> Participo do Programa de Taxas de Envio / Frete (6%, teto R$ 50 por item)</label>
+      <label class="chk"><input id="novo" type="checkbox"> Sou vendedor novo (isenção de comissão por até 60 dias)</label>
+    </form>
+  </section>
+
+  <section class="card" id="resultado" aria-live="polite">
+    <h2>Resultado por unidade</h2>
+    <table>
+      <tr><td>Preço após desconto</td><td id="r-liq"></td></tr>
+      <tr><td>Comissão da plataforma (<span id="r-pct"></span>)</td><td id="r-com"></td></tr>
+      <tr><td>Taxa fixa por item</td><td id="r-fixa"></td></tr>
+      <tr><td>Programa de Frete</td><td id="r-frete"></td></tr>
+      <tr><td>Comissão de afiliado</td><td id="r-afi"></td></tr>
+      <tr class="sub"><td>Repasse do TikTok</td><td id="r-rep"></td></tr>
+      <tr><td>Custo do produto</td><td id="r-custo"></td></tr>
+      <tr><td>Imposto</td><td id="r-imp"></td></tr>
+      <tr class="total"><td>Lucro líquido</td><td id="r-lucro"></td></tr>
+      <tr class="total"><td>Margem sobre o preço</td><td id="r-margem"></td></tr>
+    </table>
+    <p id="aviso" class="aviso"></p>
+  </section>
+
+  <!-- ADSENSE: bloco de anúncio meio -->
+  <div class="ad" aria-hidden="true">espaço para anúncio</div>
+
+  <section class="card">
+    <h2>Como as taxas são calculadas</h2>
+    <ul>
+      <li>Preço após desconto <strong>abaixo de R$ 50,00</strong>: 10% de comissão + R$ 4,00 por item.</li>
+      <li>Preço após desconto de <strong>R$ 50,00 ou mais</strong>: 6% de comissão + R$ 6,00 por item.</li>
+      <li>Programa de Taxas de Envio (Frete): 6% sobre o preço após desconto do vendedor, com teto de R$ 50,00 por item.</li>
+      <li>Vendedor novo: 0% de comissão da plataforma por até 60 dias, limitada a R$ 17.000,00 por loja mediante resgate da missão na Central do Vendedor (a taxa fixa por item de R$ 4,00 ou R$ 6,00 não é isenta e continua sendo cobrada).</li>
+    </ul>
+    <p class="nota">Valores conforme a Central do Vendedor do TikTok Shop Brasil (tabela vigente desde 15/07/2026, conferida em dezembro de 2026). As regras podem mudar: confirme na Central do Vendedor antes de definir seu preço. Esta calculadora é uma estimativa e não substitui orientação contábil.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Ferramenta independente, sem ligação oficial com o TikTok. Nenhum dado digitado sai do seu navegador.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

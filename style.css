@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:#f4f5f7;color:#1c1c1e;line-height:1.5}
+header{background:#111;color:#fff;padding:24px 16px;text-align:center}
+header h1{margin:0 0 6px;font-size:1.5rem}
+header p{margin:0;color:#ccc}
+main{max-width:640px;margin:0 auto;padding:16px}
+.card{background:#fff;border-radius:10px;padding:16px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+h2{margin-top:0;font-size:1.15rem}
+label{display:block;margin-bottom:12px;font-size:.95rem}
+input[type=number],select{display:block;width:100%;margin-top:4px;padding:10px;font-size:1rem;border:1px solid #ccc;border-radius:6px}
+.row{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+.chk{display:flex;gap:8px;align-items:flex-start}
+table{width:100%;border-collapse:collapse}
+td{padding:7px 4px;border-bottom:1px solid #eee}
+td:last-child{text-align:right;white-space:nowrap}
+.sub td{font-weight:600}
+.total td{font-weight:700;font-size:1.1rem;border-bottom:0}
+.pos{color:#0a7d32}
+.neg{color:#c0262d}
+.aviso{margin:12px 0 0;color:#8a5a00;font-size:.9rem}
+.nota{font-size:.85rem;color:#555}
+.ad{min-height:90px;border:1px dashed #bbb;color:#999;display:flex;align-items:center;justify-content:center;margin-bottom:16px;font-size:.8rem}
+footer{text-align:center;color:#666;font-size:.8rem;padding:16px}
