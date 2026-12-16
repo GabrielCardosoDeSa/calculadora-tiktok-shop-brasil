@@ -1,90 +1,405 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calculadora de Taxas e Margem do TikTok Shop Brasil</title>
-<meta name="description" content="Calcule comissão, taxa fixa, frete e lucro líquido do seu produto no TikTok Shop Brasil. Gratuito, sem cadastro.">
+<title>Calculadora de Taxas e Margem do TikTok Shop Brasil (2026)</title>
+<meta name="description" content="Calcule comissão, taxa fixa, frete, afiliados e lucro líquido do seu produto no TikTok Shop Brasil. Tabela oficial atualizada, gratuito e sem cadastro.">
 <link rel="canonical" href="https://gabrielcardosodesa.github.io/calculadora-tiktok-shop-brasil/">
+<meta name="theme-color" content="#0b0d13">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Calculadora de Taxas e Margem do TikTok Shop Brasil">
+<meta property="og:description" content="Descubra na hora quanto sobra no seu bolso em cada venda no TikTok Shop Brasil: comissão, taxa fixa, frete, afiliado e imposto.">
+<meta property="og:url" content="https://gabrielcardosodesa.github.io/calculadora-tiktok-shop-brasil/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Calculadora de Taxas e Margem do TikTok Shop Brasil",
+      "url": "https://gabrielcardosodesa.github.io/calculadora-tiktok-shop-brasil/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "inLanguage": "pt-BR",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BRL"
+      },
+      "description": "Simulador gratuito de comissão, taxa fixa, frete, afiliado, imposto e lucro líquido por venda no TikTok Shop Brasil."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual é a taxa do TikTok Shop Brasil por venda em 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende do preço do produto após o desconto do vendedor: itens abaixo de R$ 50,00 pagam 10% de comissão + R$ 4,00 de taxa fixa por unidade; itens de R$ 50,00 ou mais pagam 6% de comissão + R$ 6,00 de taxa fixa por unidade."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona o Programa de Frete (Taxas de Envio) do TikTok Shop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para lojistas participantes do Programa de Taxas de Envio, é cobrado 6% sobre o preço do produto após desconto do vendedor, limitado ao teto máximo de R$ 50,00 por item."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona a isenção de comissão de 60 dias para vendedor novo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Novos vendedores podem resgatar a missão na Central do Vendedor para ter 0% de comissão da plataforma por até 60 dias, com teto de R$ 17.000,00 por loja. A taxa fixa por item (R$ 4,00 ou R$ 6,00) não é isenta e continua sendo cobrada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Por que vender a R$ 50,00 pode compensar mais do que vender a R$ 48,00?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque R$ 50,00 muda a faixa da tabela: a R$ 48,00 (10% + R$ 4,00) a taxa da plataforma soma R$ 8,80, enquanto a R$ 50,00 (6% + R$ 6,00) soma R$ 9,00 — você recebe R$ 2,00 a mais no preço pagando apenas R$ 0,20 a mais de taxa para a plataforma."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <!-- ADSENSE: espaço para o script do Google AdSense -->
 </head>
 <body>
-<header>
-  <h1>Calculadora de Taxas e Margem do TikTok Shop Brasil</h1>
-  <p>Descubra quanto sobra no seu bolso em cada venda.</p>
+<div class="ambient-glow" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-top">
+    <div class="brand">
+      <span class="brand-icon" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+          <path d="M3 6h18"></path>
+          <path d="M16 10a4 4 0 0 1-8 0"></path>
+        </svg>
+      </span>
+      <span class="brand-name">CalcShop <span class="brand-br">BR</span></span>
+    </div>
+
+    <button type="button" id="themeToggle" class="theme-btn" aria-label="Alternar entre tema escuro e claro">
+      <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4"></circle>
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+      </svg>
+      <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+      </svg>
+      <span class="theme-label" id="themeLabel">Claro</span>
+    </button>
+  </div>
+
+  <div class="container hero-copy">
+    <div class="badge-pill">
+      <span class="pulse-dot" aria-hidden="true"></span>
+      Tabela Oficial Central do Vendedor · 2026
+    </div>
+    <h1>Calculadora de Taxas e Margem do <span class="text-gradient">TikTok Shop Brasil</span></h1>
+    <p class="hero-sub">Descubra na hora quanto sobra limpo no seu bolso em cada venda — simule comissão, taxa fixa, frete, afiliados e impostos antes de anunciar.</p>
+  </div>
 </header>
 
-<main>
+<main class="container">
   <!-- ADSENSE: bloco de anúncio topo -->
-  <div class="ad" aria-hidden="true">espaço para anúncio</div>
+  <div class="ad" aria-hidden="true"></div>
 
-  <section class="card">
-    <h2>Dados do produto</h2>
-    <form id="f" onsubmit="return false">
-      <label>Preço de venda (R$)
-        <input id="preco" type="number" min="0" step="0.01" value="59.90" inputmode="decimal">
-      </label>
-      <div class="row">
-        <label>Desconto do vendedor
-          <input id="desconto" type="number" min="0" step="0.01" value="0" inputmode="decimal">
-        </label>
-        <label>Tipo
-          <select id="descTipo">
-            <option value="rs">R$</option>
-            <option value="pct">%</option>
-          </select>
-        </label>
+  <div class="calc-grid">
+    <section class="card form-card" aria-labelledby="titulo-dados">
+      <div class="card-head">
+        <h2 id="titulo-dados">Dados da sua venda</h2>
+        <span class="faixa-pill" id="r-faixa-badge">Faixa ≥ R$ 50 (6% + R$ 6)</span>
       </div>
-      <label>Custo do produto (R$)
-        <input id="custo" type="number" min="0" step="0.01" value="20" inputmode="decimal">
-      </label>
-      <label>Imposto / Nota Fiscal (%)
-        <input id="imposto" type="number" min="0" max="100" step="0.01" value="6" inputmode="decimal">
-      </label>
-      <label>Comissão de afiliado (%) — opcional
-        <input id="afiliado" type="number" min="0" max="100" step="0.01" value="0" inputmode="decimal">
-      </label>
-      <label class="chk"><input id="frete" type="checkbox" checked> Participo do Programa de Taxas de Envio / Frete (6%, teto R$ 50 por item)</label>
-      <label class="chk"><input id="novo" type="checkbox"> Sou vendedor novo (isenção de comissão por até 60 dias)</label>
-    </form>
-  </section>
 
-  <section class="card" id="resultado" aria-live="polite">
-    <h2>Resultado por unidade</h2>
-    <table>
-      <tr><td>Preço após desconto</td><td id="r-liq"></td></tr>
-      <tr><td>Comissão da plataforma (<span id="r-pct"></span>)</td><td id="r-com"></td></tr>
-      <tr><td>Taxa fixa por item</td><td id="r-fixa"></td></tr>
-      <tr><td>Programa de Frete</td><td id="r-frete"></td></tr>
-      <tr><td>Comissão de afiliado</td><td id="r-afi"></td></tr>
-      <tr class="sub"><td>Repasse do TikTok</td><td id="r-rep"></td></tr>
-      <tr><td>Custo do produto</td><td id="r-custo"></td></tr>
-      <tr><td>Imposto</td><td id="r-imp"></td></tr>
-      <tr class="total"><td>Lucro líquido</td><td id="r-lucro"></td></tr>
-      <tr class="total"><td>Margem sobre o preço</td><td id="r-margem"></td></tr>
-    </table>
-    <p id="aviso" class="aviso"></p>
-  </section>
+      <form id="f" onsubmit="return false" novalidate>
+        <div class="field">
+          <div class="label-row">
+            <label for="preco">Preço de venda</label>
+            <div class="presets" role="group" aria-label="Preços rápidos para testar">
+              <button type="button" class="preset-chip" data-preco="39.90">R$ 39,90</button>
+              <button type="button" class="preset-chip is-active" data-preco="59.90">R$ 59,90</button>
+              <button type="button" class="preset-chip" data-preco="99.90">R$ 99,90</button>
+              <button type="button" class="preset-chip" data-preco="149.90">R$ 149,90</button>
+            </div>
+          </div>
+          <div class="input-wrap has-prefix">
+            <span class="adornment prefix" aria-hidden="true">R$</span>
+            <input id="preco" type="number" min="0" step="0.01" value="59.90" inputmode="decimal" placeholder="0,00">
+          </div>
+        </div>
+
+        <div class="row-discount">
+          <div class="field">
+            <label for="desconto">Desconto do vendedor</label>
+            <div class="input-wrap">
+              <input id="desconto" type="number" min="0" step="0.01" value="0" inputmode="decimal" placeholder="0">
+            </div>
+          </div>
+          <div class="field">
+            <label for="descTipo">Formato</label>
+            <div class="input-wrap select-wrap">
+              <select id="descTipo">
+                <option value="rs">R$ (reais)</option>
+                <option value="pct">% (percentual)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="row-two">
+          <div class="field">
+            <label for="custo">Custo do produto</label>
+            <div class="input-wrap has-prefix">
+              <span class="adornment prefix" aria-hidden="true">R$</span>
+              <input id="custo" type="number" min="0" step="0.01" value="20" inputmode="decimal" placeholder="0,00">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="imposto">Imposto / NF</label>
+            <div class="input-wrap has-suffix">
+              <input id="imposto" type="number" min="0" max="100" step="0.01" value="6" inputmode="decimal" placeholder="0">
+              <span class="adornment suffix" aria-hidden="true">%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="afiliado">Comissão de afiliado <span class="opt-tag">opcional</span></label>
+          <div class="input-wrap has-suffix">
+            <input id="afiliado" type="number" min="0" max="100" step="0.01" value="0" inputmode="decimal" placeholder="0">
+            <span class="adornment suffix" aria-hidden="true">%</span>
+          </div>
+        </div>
+
+        <div class="toggles-group">
+          <label class="switch-card" for="frete">
+            <span class="switch-text">
+              <span class="switch-title">Programa de Taxas de Envio (Frete)</span>
+              <span class="switch-desc">6% sobre o preço com desconto · teto de R$ 50,00 por item</span>
+            </span>
+            <input id="frete" type="checkbox" class="switch-input" checked>
+            <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+          </label>
+
+          <label class="switch-card" for="novo">
+            <span class="switch-text">
+              <span class="switch-title">Sou vendedor novo (isenção de 60 dias)</span>
+              <span class="switch-desc">0% de comissão até R$ 17 mil · mantém a taxa fixa por item</span>
+            </span>
+            <input id="novo" type="checkbox" class="switch-input">
+            <span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span>
+          </label>
+        </div>
+      </form>
+    </section>
+
+    <section class="card result-card" id="resultado" aria-live="polite" aria-labelledby="titulo-resultado">
+      <div class="result-header">
+        <h2 id="titulo-resultado">Resultado por unidade</h2>
+        <span id="r-status-badge" class="status-badge status-good">Margem saudável</span>
+      </div>
+
+      <div class="hero-result" id="heroBox">
+        <div class="hero-main">
+          <span class="hero-caption">Lucro líquido no bolso</span>
+          <strong id="r-lucro" class="pos">R$ 23,13</strong>
+        </div>
+        <div class="hero-margin">
+          <span class="hero-caption">Margem líquida</span>
+          <strong id="r-margem" class="pos">38,61%</strong>
+        </div>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-item">
+          <span class="kpi-label">Repasse do TikTok</span>
+          <strong class="kpi-val" id="r-rep">R$ 46,72</strong>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-label">Taxas + Afiliado</span>
+          <strong class="kpi-val kpi-fees" id="r-taxas-total">- R$ 13,18</strong>
+        </div>
+      </div>
+
+      <div class="split-meter" aria-label="Divisão do preço de venda">
+        <div class="meter-track">
+          <div class="meter-seg seg-fees" id="bar-taxas" style="width: 22%"></div>
+          <div class="meter-seg seg-costs" id="bar-custos" style="width: 39.4%"></div>
+          <div class="meter-seg seg-profit" id="bar-lucro" style="width: 38.6%"></div>
+        </div>
+        <div class="meter-legend">
+          <span><i class="dot dot-fees" aria-hidden="true"></i>Taxas <b id="leg-taxas">22%</b></span>
+          <span><i class="dot dot-costs" aria-hidden="true"></i>Custo+NF <b id="leg-custos">39%</b></span>
+          <span><i class="dot dot-profit" aria-hidden="true"></i>Lucro <b id="leg-lucro">39%</b></span>
+        </div>
+      </div>
+
+      <p id="aviso" class="aviso"></p>
+
+      <details class="breakdown" id="detalheTaxas">
+        <summary class="breakdown-summary">
+          <span>Ver detalhamento das taxas</span>
+          <svg class="chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </summary>
+        <div class="breakdown-body">
+          <table class="breakdown-table">
+            <tbody>
+              <tr>
+                <td>Preço após desconto</td>
+                <td id="r-liq">R$ 59,90</td>
+              </tr>
+              <tr>
+                <td>Comissão da plataforma (<span id="r-pct">6%</span>)</td>
+                <td id="r-com" class="val-deduct">- R$ 3,59</td>
+              </tr>
+              <tr>
+                <td>Taxa fixa por item</td>
+                <td id="r-fixa" class="val-deduct">- R$ 6,00</td>
+              </tr>
+              <tr>
+                <td>Programa de Frete</td>
+                <td id="r-frete" class="val-deduct">- R$ 3,59</td>
+              </tr>
+              <tr>
+                <td>Comissão de afiliado</td>
+                <td id="r-afi" class="val-deduct">- R$ 0,00</td>
+              </tr>
+              <tr class="sub">
+                <td>Repasse líquido do TikTok</td>
+                <td id="r-rep-tab">R$ 46,72</td>
+              </tr>
+              <tr>
+                <td>Custo do produto</td>
+                <td id="r-custo" class="val-deduct">- R$ 20,00</td>
+              </tr>
+              <tr>
+                <td>Imposto / Nota Fiscal</td>
+                <td id="r-imp" class="val-deduct">- R$ 3,59</td>
+              </tr>
+              <tr class="total">
+                <td>Lucro líquido por venda</td>
+                <td id="r-lucro-tab" class="pos">R$ 23,13</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+  </div>
 
   <!-- ADSENSE: bloco de anúncio meio -->
-  <div class="ad" aria-hidden="true">espaço para anúncio</div>
+  <div class="ad" aria-hidden="true"></div>
 
-  <section class="card">
-    <h2>Como as taxas são calculadas</h2>
-    <ul>
-      <li>Preço após desconto <strong>abaixo de R$ 50,00</strong>: 10% de comissão + R$ 4,00 por item.</li>
-      <li>Preço após desconto de <strong>R$ 50,00 ou mais</strong>: 6% de comissão + R$ 6,00 por item.</li>
-      <li>Programa de Taxas de Envio (Frete): 6% sobre o preço após desconto do vendedor, com teto de R$ 50,00 por item.</li>
-      <li>Vendedor novo: 0% de comissão da plataforma por até 60 dias, limitada a R$ 17.000,00 por loja mediante resgate da missão na Central do Vendedor (a taxa fixa por item de R$ 4,00 ou R$ 6,00 não é isenta e continua sendo cobrada).</li>
-    </ul>
-    <p class="nota">Valores conforme a Central do Vendedor do TikTok Shop Brasil (tabela vigente desde 15/07/2026, conferida em dezembro de 2026). As regras podem mudar: confirme na Central do Vendedor antes de definir seu preço. Esta calculadora é uma estimativa e não substitui orientação contábil.</p>
+  <section class="card info-section" id="como-calculamos" aria-labelledby="titulo-como">
+    <div class="section-intro">
+      <h2 id="titulo-como">Como calculamos as taxas do TikTok Shop Brasil</h2>
+      <p>Aplicamos exatamente a tabela vigente da Central do Vendedor do TikTok Shop Brasil sobre o preço final pago pelo cliente após o desconto do lojista:</p>
+    </div>
+
+    <div class="rules-grid">
+      <article class="rule-box">
+        <span class="rule-tag tag-pink">Abaixo de R$ 50,00</span>
+        <h3>10% + R$ 4,00 fixos</h3>
+        <p>Para itens cujo preço após desconto do vendedor fique até R$ 49,99, aplica-se 10% de comissão da plataforma mais R$ 4,00 por unidade vendida.</p>
+      </article>
+
+      <article class="rule-box">
+        <span class="rule-tag tag-cyan">R$ 50,00 ou mais</span>
+        <h3>6% + R$ 6,00 fixos</h3>
+        <p>A partir de R$ 50,00 após desconto, a comissão cai para 6% do valor do item, somada à taxa fixa de R$ 6,00 por unidade.</p>
+      </article>
+
+      <article class="rule-box">
+        <span class="rule-tag tag-neutral">Programa de Frete</span>
+        <h3>6% (teto R$ 50,00)</h3>
+        <p>No Programa de Taxas de Envio, o custo é de 6% sobre o preço após desconto do vendedor, limitado ao máximo de R$ 50,00 por item.</p>
+      </article>
+
+      <article class="rule-box">
+        <span class="rule-tag tag-mint">Vendedor Novo (60 dias)</span>
+        <h3>0% de comissão</h3>
+        <p>Mediante resgate da missão na Central do Vendedor, zera a comissão por até 60 dias (teto de R$ 17.000,00 por loja). A taxa fixa de R$ 4 ou R$ 6 continua valendo.</p>
+      </article>
+    </div>
+
+    <p class="nota">Valores conforme a Central do Vendedor do TikTok Shop Brasil (tabela vigente desde 15/07/2026, conferida em dezembro de 2026). As regras podem mudar: confirme sempre na Central do Vendedor antes de precificar seu catálogo. Esta calculadora é uma estimativa operacional e não substitui orientação contábil.</p>
+  </section>
+
+  <section class="card faq-section" id="perguntas-frequentes" aria-labelledby="titulo-faq">
+    <div class="section-intro">
+      <h2 id="titulo-faq">Perguntas frequentes (FAQ)</h2>
+      <p>Tire as dúvidas mais comuns antes de definir o preço e a margem dos seus produtos.</p>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary>Qual é a taxa do TikTok Shop Brasil por venda em 2026?</summary>
+        <p>A cobrança da plataforma é dividida em duas faixas pelo preço do produto após o desconto do vendedor: abaixo de <strong>R$ 50,00</strong> você paga <strong>10% de comissão + R$ 4,00 de taxa fixa</strong> por item; de <strong>R$ 50,00 para cima</strong> você paga <strong>6% de comissão + R$ 6,00 de taxa fixa</strong> por item.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Como funciona o Programa de Taxas de Envio (Frete)?</summary>
+        <p>Se a sua loja participa do Programa de Taxas de Envio do TikTok Shop para oferecer benefícios de entrega aos compradores, é descontada uma taxa de <strong>6% sobre o preço após desconto</strong>, travada no teto máximo de <strong>R$ 50,00 por unidade</strong>.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Na isenção de 60 dias para novos vendedores eu não pago nenhuma taxa?</summary>
+        <p>Você fica isento apenas da <strong>comissão percentual (0%)</strong> por até 60 dias, respeitando o limite de <strong>R$ 17.000,00</strong> em vendas após ativar a missão na Central do Vendedor. A <strong>taxa fixa de R$ 4,00 ou R$ 6,00 por item</strong> e o Programa de Frete (se ativo) continuam sendo cobrados normalmente.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Por que vender a R$ 50,00 pode ser melhor do que vender a R$ 48,00?</summary>
+        <p>Porque R$ 50,00 é a virada da tabela. Em um produto de <strong>R$ 48,00</strong> (10% + R$ 4,00), a plataforma retém <strong>R$ 8,80</strong>. Ao ajustar para <strong>R$ 50,00</strong> (6% + R$ 6,00), a retenção vai para <strong>R$ 9,00</strong>: o preço sobe R$ 2,00 e a taxa da plataforma aumenta só R$ 0,20, melhorando seu lucro por unidade.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Como são descontados afiliados e impostos da nota fiscal?</summary>
+        <p>A comissão de criadores afiliados e o percentual estimado de imposto (como DAS do Simples Nacional) são calculados sobre o valor da venda após o desconto do vendedor. O repasse do TikTok já vem líquido das taxas da plataforma e do afiliado; dele você abate o custo do produto e o imposto para chegar ao lucro real.</p>
+      </details>
+    </div>
   </section>
 </main>
 
-<footer>
-  <p>Ferramenta independente, sem ligação oficial com o TikTok. Nenhum dado digitado sai do seu navegador.</p>
+<div class="mobile-sticky-bar" id="stickyBar" aria-hidden="true">
+  <div class="sticky-metrics">
+    <span class="sticky-kicker">Lucro líquido</span>
+    <div class="sticky-nums">
+      <strong id="r-lucro-mob" class="pos">R$ 23,13</strong>
+      <span class="sticky-pill pos" id="r-margem-mob">38,61%</span>
+    </div>
+  </div>
+  <a href="#resultado" class="sticky-cta">Ver taxas</a>
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <nav class="footer-links" aria-label="Atalhos da página">
+      <a href="#f">Calculadora</a>
+      <a href="#como-calculamos">Como calculamos</a>
+      <a href="#perguntas-frequentes">FAQ</a>
+    </nav>
+    <p class="footer-privacy">100% gratuito e privado: nenhum valor digitado sai do seu navegador.</p>
+    <p class="footer-copy">Ferramenta independente criada para vendedores brasileiros, sem ligação oficial com o TikTok ou ByteDance.</p>
+  </div>
 </footer>
+
 <script src="app.js"></script>
 </body>
 </html>
