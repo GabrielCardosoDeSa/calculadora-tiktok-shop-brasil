@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gabrielcardosodesa.github.io/calculadora-tiktok-shop-brasil/sitemap.xml
